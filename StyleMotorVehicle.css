@@ -1,0 +1,143 @@
+/* Colours */
+ 
+:root{ --dark:#17324d; 
+  --accent:#ffc533; 
+  --bg:#eef2f5; 
+}
+ 
+*{ box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+body { 
+    font-family: "Trebuchet MS", 
+    sans-serif; 
+    background: var(--bg); 
+    color: var(--dark); 
+    line-height: 1.6; 
+}
+
+/* Header and menu */
+header { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    gap: 10px; 
+    padding: 16px 5%; 
+    background: var(--dark); 
+    color: white; 
+    font-size: 1.2rem; 
+    border-bottom: 6px solid var(--accent); 
+}
+
+nav { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 18px; 
+    font-size: 1.5rem; 
+}
+
+nav a { 
+    color: rgb(255, 255, 255); 
+    text-decoration: none; 
+}
+
+nav a:hover, nav a.on { 
+    color: var(--accent); 
+}
+
+main { 
+    max-width: 1000px; 
+    min-height: 75vh; 
+    margin: auto; 
+    padding: 30px 20px; 
+}
+
+h1 { 
+    margin-bottom: 16px; 
+}
+
+/* Home page and login */
+.home { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 40px; 
+    align-items: center; 
+}
+
+.home > * { 
+    flex: 1 1 280px; 
+}
+
+.home h1 { 
+    font-size: 2.6rem; 
+    line-height: 1.2; 
+}
+
+.login, article, .item { 
+    background: white; 
+    border-radius: 8px; 
+    padding: 22px; 
+}
+
+input { 
+    width: 100%; 
+    padding: 10px; 
+    margin-bottom: 12px; 
+    border: 1px solid #9aa; 
+    border-radius: 4px; 
+}
+
+/* Product cards */
+.grid 
+{ display: flex; 
+  flex-direction: row; 
+  gap: 20px; 
+}
+
+.pic { 
+    font-size: 5rem; 
+    text-align: center; 
+    background: var(--bg); 
+}
+
+.id { 
+    font-weight: bold; 
+    color: #56708a; 
+}
+
+.price { 
+    font-size: 1.3rem; 
+    font-weight: bold; 
+}
+
+.btn { display: inline-block; 
+    margin: 8px 8px 0 0; 
+    padding: 10px 18px; 
+    background: var(--accent); 
+    color: var(--dark); 
+    border: 0; 
+    border-radius: 4px; 
+    font: bold 1rem "Trebuchet MS", sans-serif; 
+    text-decoration: none; 
+    cursor: pointer; 
+}
+
+.btn:hover { 
+    background: #ffb000; 
+}
+
+/* Cart: only the item named in the URL (#ID) is shown */
+.item { display: none; }
+.item:target { display: block; }
+.item:target ~ .empty { display: none; }
+
+footer 
+{ text-align: center; padding: 16px; background: var(--dark); color: white; }
+
+/* Main page sections and login page */
+.section 
+{ margin: 30px 0 14px; }
+.solo 
+{ max-width: 360px; margin: auto; }
